@@ -1,4 +1,5 @@
-## About
+![alt](url)## About
+![rudycheva_post_5_6_2025_12_30_25 PM3626729119019347807](https://github.com/user-attachments/assets/a1be6d85-ad83-437e-a0d6-7ae446bb0652)
 
 Isabella is a jewelry designer whose work focuses on craftsmanship, structure, and understated elegance. Her approach to design emphasizes balance between form, material, and the emotional experience of wearing a piece.
 
